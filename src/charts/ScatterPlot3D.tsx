@@ -124,6 +124,7 @@ export function ScatterPlot3D() {
         Scrollbar.MouseWheelZoomSmoothness = 4;
         Scrollbar.ScrollSmoothness = 2;
         Scrollbar.PinchZoomSmoothness = 2;
+        Scrollbar.PinchZoomFactor = 0.15;
         Allow.FocalRect = false;
 
         Pe3do1.PeFunction.Force3dxVerticeRebuild = true;
